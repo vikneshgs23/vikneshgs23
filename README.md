@@ -5,16 +5,18 @@
 I build test automation frameworks with **Java + Selenium** and **JavaScript + Playwright**,
 and I'm looking for QA Automation / SDET roles.
 
+🌐 **Portfolio:** [vikneshgs23.github.io](https://vikneshgs23.github.io/)
+
 ---
 
 ### 🚀 About Me
 
 - 💻 Hands-on with UI test automation in **Java (Selenium, TestNG)** and **JavaScript (Playwright)**
 - 🔌 API testing with **Postman**, **Newman** and **REST Assured**: test design, scripted assertions, CLI runs and HTML reports
-- 🎯 Focused on clean test architecture: Page Object Model, data-driven tests, cross-browser and parallel execution
+- 🔗 Hybrid UI + API tests that combine Selenium and REST Assured in one scenario, so the UI and the backend are checked against each other
+- 🎯 Focused on clean test architecture: Page Object Model, data-driven tests, isolated test data, cross-browser and parallel execution
 - ⚙️ Run my suites in CI with **GitHub Actions**, including scheduled daily runs with published reports
 - 🧪 Manual testing background (UI and end-to-end), passed **ISTQB CTFL**
-
 
 ---
 
@@ -42,6 +44,9 @@ and I'm looking for QA Automation / SDET roles.
 
 ### 🧪 Featured Projects
 
+**ParaBank UI + API Automation Framework (Java + Selenium + REST Assured)**: End-to-end automation for Parasoft's demo banking app, covering registration, login, accounts, fund transfers, bill pay and transaction search. Includes hybrid tests where the UI and API verify each other (UI balances match the API, a UI transfer is confirmed through the API, an API-created account shows up in the UI). Each test registers its own user, so tests never depend on existing data. CI builds ParaBank from source in Docker and runs the full suite against it, with the Extent report published to GitHub Pages.
+[Repo](https://github.com/vikneshgs23/parabank-ui-api-automation-framework) · [Live Report](https://vikneshgs23.github.io/parabank-ui-api-automation-framework/)
+
 **Selenium + TestNG Framework (Java)**: UI automation for SauceDemo with Page Object Model, Extent Reports and GitHub Actions CI
 [Repo](https://github.com/vikneshgs23/saucedemo-selenium-testng-framework) · [Live Report](https://vikneshgs23.github.io/saucedemo-selenium-testng-framework/)
 
@@ -63,4 +68,6 @@ and I'm looking for QA Automation / SDET roles.
 
 ### 📬 Connect With Me
 
+- **Portfolio:** [vikneshgs23.github.io](https://vikneshgs23.github.io/)
 - **LinkedIn:** [linkedin.com/in/gs-viknesh](https://www.linkedin.com/in/gs-viknesh)
+- **Email:** vikneshgs2002@gmail.com
